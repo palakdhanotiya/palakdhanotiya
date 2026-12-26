@@ -1,182 +1,202 @@
-# <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=28&duration=3500&pause=1000&color=8A2BE2&center=true&vCenter=true&width=1000&lines=Hi+There!+I'm+Palak+Dhanotiya+%F0%9F%91%8B;BTech+Computer+Science+Engineering+Student;Building+Palynx+%F0%9F%8C%8C;Game+Development+%7C+AI+%7C+Cybersecurity;Learning+Today+Building+Tomorrow+%F0%9F%9A%80" alt="Typing SVG" />
+# 👋 Hi, I'm Palak Dhanotiya
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=palakdhanotiya&label=Profile%20Views&color=8A2BE2&style=for-the-badge" alt="profile views" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=25&duration=3500&pause=1000&color=8A2BE2&center=true&vCenter=true&width=1000&lines=Computer+Science+Engineering+Student;Python+%26+Java+Developer;AI+%26+Cybersecurity+Researcher;Indie+Game+Developer;Turning+Ideas+Into+Technology+%F0%9F%9A%80" alt="Typing SVG" />
+
+<img src="https://komarev.com/ghpvc/?username=palakdhanotiya&label=Profile%20Views&color=8A2BE2&style=for-the-badge" alt="Profile Views" />
+
+**Building • Experimenting • Researching • Creating**
 
 </div>
 
 ---
 
-# 🎮 Welcome to My Digital Universe
-
-<img align="right" alt="Coding" width="350" src="https://media.giphy.com/media/l0HlBO7eyXzSZkJri/giphy.gif"/>
-
 ## 👩‍💻 About Me
 
-Hi, I'm **Palak Dhanotiya**, a BTech Computer Science Engineering student from India 🇮🇳.
+I'm **Palak Dhanotiya**, a third-year B.Tech Computer Science Engineering student from India 🇮🇳.
 
-I enjoy building projects that combine technology, creativity, and problem-solving. My interests span game development, artificial intelligence, cybersecurity, software engineering, and entrepreneurship.
+I'm interested in building technology that combines software engineering, artificial intelligence, cybersecurity, and creative problem-solving.
 
-Currently, I'm focused on strengthening my technical foundations while building projects, conducting research, and working toward my long-term vision.
+Rather than limiting myself to one domain, I enjoy exploring different areas of computer science through practical projects, research experiments, and independent development.
 
----
-
-## 🌌 Building Palynx
-
-**Palynx** is my long-term vision for creating innovative games, intelligent products, and impactful technology solutions.
-
-```text
-Learn → Build → Launch → Scale
-```
+- 💻 Developing software applications using Python and Java.
+- 🔐 Exploring cybersecurity and AI-generated code security.
+- 🎮 Creating 3D environments and indie game prototypes.
+- 🌐 Building full-stack applications and backend systems.
+- 🧪 Experimenting with new technologies and unconventional project ideas.
+- 🚀 Interested in research, entrepreneurship, and innovative technology.
 
 ---
 
-## 🎯 Current Focus
+## 🎯 What I'm Currently Working On
 
-🎮 Building a Unity-based Indie Game
-
-🔐 Researching Cybersecurity Risks of AI-Generated Code
-
-🌐 Learning Backend Development with Flask & Django
-
-🤖 Exploring Artificial Intelligence Fundamentals
-
-🚀 Building the foundation of Palynx
-
-📂 Expanding my GitHub portfolio through consistent projects
+- 🔐 **AI & Cybersecurity Research:** Investigating security risks associated with AI-generated code.
+- 🎮 **Indie Game Development:** Developing *The Lost Magic Village* using Blender and Unity.
+- 🗂️ **THE UNKNOWN FILES:** Developing an interactive digital mystery and research archive.
+- 🌐 **Backend Development:** Strengthening Flask, Django, JavaScript and database integration.
+- 🤖 **AI Exploration:** Understanding intelligent systems and their applications.
 
 ---
 
-# 📚 Skills & Learning Journey
+## 🛠️ Technical Skills
 
-## ✅ Completed Foundations
+### Programming Languages
 
-```text
-Python
-Java
-C
-C++
-HTML
-CSS
-Git & GitHub
-Unity Basics
-Blender Basics
-Research Writing
-```
-
-## 🌱 Currently Learning
-
-```text
-Flask
-Django
-JavaScript
-Artificial Intelligence Fundamentals
-Cybersecurity Fundamentals
-Database Management Systems
-Software Engineering
-Advanced Unity Development
-Game Systems Design
-```
-
----
-
-# ⚡ Tech Stack
-
-### 💻 Languages
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,html,css" />
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,html,css,js" />
 </p>
 
-### 🌐 Web Development
+### Web & Backend Development
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=flask,django,js" />
+<p>
+<img src="https://skillicons.dev/icons?i=flask,django,html,css,js" />
 </p>
 
-### 🛠 Tools & Technologies
+### Databases & Backend Services
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,supabase" />
 </p>
 
-### 🎮 Game Development
+### Game Development & 3D Design
 
-<p align="left">
+<p>
 <img src="https://skillicons.dev/icons?i=unity,blender" />
 </p>
 
-### 🚀 Exploring
+### Tools & Development Environment
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=mysql" />
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
 </p>
 
----
+### Additional Areas
 
-# 💼 Experience
-
-### Python Development Intern
-
-**Sysslan (Remote Internship)**
-
-* Completed Python development tasks and assignments
-* Worked with GitHub for version control and project management
-* Strengthened programming and problem-solving skills
-* Gained practical software development experience
+- Cybersecurity Fundamentals
+- AI & Machine Learning Fundamentals
+- Database Management Systems
+- Software Engineering
+- Research & Technical Documentation
+- 3D Environment Design
+- Game Systems Development
 
 ---
 
-# 🚀 Featured Projects
+## 💼 Experience & Training
 
-### 🎮 Cozy Village Adventure Game
+### 🐍 Python Development Intern
+**Sysslan IT Solutions | Remote**
 
-A low-poly Unity game featuring exploration, collectibles, environmental storytelling, and village restoration mechanics using custom Blender-created assets.
+*22 May 2026 – 22 June 2026*
 
-### 🔐 AI Code Security Research
+- Completed assigned Python development tasks.
+- Applied programming concepts to practical assignments.
+- Maintained project code using GitHub.
+- Developed hands-on programming and problem-solving experience.
 
-**Research Topic: Cybersecurity Risks of AI-Generated Code**
+### ☕ Core Java Programming
+**Programming Training**
 
-Studying security vulnerabilities, risks, and secure coding practices associated with AI-assisted software development.
+*4 June 2026 – 6 July 2026*
 
-### 🌐 Web Development Journey
+- Completed a month-long Core Java programming learning period.
+- Practiced object-oriented programming concepts.
+- Strengthened Java fundamentals and application development skills.
 
-Building backend applications using Flask and Django while learning software architecture and deployment workflows.
+### 🎮 3D Game Development & Design
+**Independent Development | Blender & Unity**
 
-### 📂 GitHub Portfolio
-
-Maintaining multiple repositories covering Python development, programming fundamentals, research work, web technologies, and game development.
-
----
-
-# 🛣️ Roadmap
-
-```mermaid
-graph TD
-
-A[Programming Fundamentals] --> B[Build Projects]
-
-B --> C[Portfolio Development]
-
-C --> D[Game Development]
-
-D --> E[Publish Indie Games]
-
-E --> F[Build Community]
-
-F --> G[AI & Cybersecurity Projects]
-
-G --> H[Product Development]
-
-H --> I[Launch Palynx]
-
-I --> J[Global Gaming & Technology Ecosystem]
-```
+- Completed an intensive 15-day game development sprint.
+- Created low-poly 3D environments and game assets using Blender.
+- Worked on environmental design, houses, vegetation, props, and world-building.
+- Explored asset export, scene integration, and environment development in Unity.
+- Developed practical understanding of the 3D game development pipeline.
 
 ---
 
-# 📊 GitHub Analytics
+## 🚀 Featured Projects
+
+### 🔐 CodeShield
+**Python | Flask | Cybersecurity**
+
+A Python-based security scanning project with a Flask web interface.
+
+- Developed a security-focused code scanning application.
+- Integrated scanning functionality with a web-based interface.
+- Explored secure coding practices and vulnerability identification.
+
+🔗 [GitHub Repository](https://github.com/palakdhanotiya/CodeShield)  
+🌐 [Live Application](https://codeshield-h4rk.onrender.com/)
+
+### 🗂️ THE UNKNOWN FILES
+**Web Development | Interactive Digital Archive**
+
+An interactive digital mystery and research archive designed around structured case files and user submissions.
+
+- Case-file-based information organization.
+- Interactive submission functionality.
+- Archivist review system.
+- Digital investigation and discovery experience.
+
+### 🍽️ QR-Based Restaurant Ordering System
+**HTML | CSS | JavaScript | Supabase**
+
+A digital restaurant ordering solution that simplifies the customer ordering process through table-specific QR codes.
+
+- QR-based table identification.
+- Digital menu and category browsing.
+- Shopping cart and checkout workflow.
+- Order ID generation.
+- Supabase-connected order management.
+- Order status tracking.
+
+### 🎮 The Lost Magic Village
+**Unity | Blender | 3D Game Development**
+
+A low-poly fantasy adventure game featuring exploration, enemies, missions, and village restoration.
+
+- Designed multiple fantasy environments.
+- Created custom 3D assets using Blender.
+- Planned four explorable zones.
+- Developed environmental storytelling and restoration mechanics.
+- Explored Unity scene building and asset integration.
+
+### 🌐 SkillVerse
+**Web Development Project**
+
+A completed web development project focused on building an interactive digital platform.
+
+### 📧 Java Mail Sender
+**Java | Apache NetBeans**
+
+A Java-based email sending application developed using Apache NetBeans.
+
+### 🔬 AI-Generated Code Security Research
+**Cybersecurity | Research | Software Security**
+
+Research project exploring cybersecurity risks associated with AI-generated code.
+
+- Investigating vulnerabilities in AI-assisted software development.
+- Exploring secure coding approaches.
+- Studying security evaluation and risk mitigation.
+- Building a foundation for deeper research into AI and software security.
+
+🔗 [Research Repository](https://github.com/palakdhanotiya/cybersecurity-risks-ai-generated-code)
+
+---
+
+## 📚 Certifications & Achievements
+
+- NPTEL Certification – Silver Batch (79%).
+- 18+ professional and technical certificates.
+- Python Development Internship – Sysslan IT Solutions.
+- Core Java Programming training.
+- Hands-on experience with independent software and game development projects.
+
+---
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
@@ -188,7 +208,7 @@ I --> J[Global Gaming & Technology Ecosystem]
 
 ---
 
-# 🔥 GitHub Streak
+## 🔥 Contribution Streak
 
 <div align="center">
 
@@ -198,7 +218,7 @@ I --> J[Global Gaming & Technology Ecosystem]
 
 ---
 
-# 📈 Contribution Activity
+## 📈 Contribution Activity
 
 <div align="center">
 
@@ -208,9 +228,9 @@ I --> J[Global Gaming & Technology Ecosystem]
 
 ---
 
-# 🌐 Connect With Me
+## 🌐 Connect With Me
 
-<p align="left">
+<div align="left">
 
 <a href="https://www.linkedin.com/in/palak-dhanotiya">
 <img src="https://skillicons.dev/icons?i=linkedin" />
@@ -220,50 +240,26 @@ I --> J[Global Gaming & Technology Ecosystem]
 <img src="https://skillicons.dev/icons?i=github" />
 </a>
 
-</p>
+</div>
+
+- 📍 India
+- 💼 [LinkedIn](https://www.linkedin.com/in/palak-dhanotiya)
+- 💻 [GitHub](https://github.com/palakdhanotiya)
 
 ---
 
-# 🏆 Mindset
+## 🌌 My Philosophy
 
-```text
-Every expert was once a beginner.
-Every project starts with an idea.
-Every company starts with a vision.
+> Ideas are everywhere. What matters is the courage to experiment, the discipline to build, and the curiosity to keep exploring.
 
-Today I learn.
-Tomorrow I build.
-One day I lead.
-```
-
----
-
-# 💡 Vision
-
-> I want to build games, products, and technologies that create meaningful experiences and solve real-world problems.
-
-### Long-Term Goals
-
-🎮 Build memorable games
-
-🤖 Create intelligent products
-
-🔐 Develop secure technology
-
-🚀 Launch innovative ventures
-
-🌍 Contribute to the future of technology
-
----
+I believe in learning beyond boundaries, combining different fields of technology, and building things that have the potential to make a difference.
 
 <div align="center">
 
-## ⭐ Building the Future, One Project at a Time ⭐
+### ⭐ Learning Beyond Limits. Building Beyond Boundaries. ⭐
 
-### Palak Dhanotiya
+**Palak Dhanotiya**
 
-**Developer • Game Creator • Researcher • Builder**
-
-🌌 Building Palynx
+*Developer • Researcher • Game Creator • Innovator*
 
 </div>
