@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 248" width="1200" height="248" role="img" aria-label="Experience, Training, and Achievements Timeline">
+  <defs>
+    <linearGradient id="tlBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080B16"/>
+      <stop offset="100%" stop-color="#130C2A"/>
+    </linearGradient>
+    <linearGradient id="tlLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C084FC"/>
+      <stop offset="35%" stop-color="#22D3EE"/>
+      <stop offset="68%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'Fira Code', 'Consolas', monospace; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="244" rx="22" fill="url(#tlBg)" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
+
+  <text x="36" y="40" class="mono" font-size="11.5" font-weight="600" fill="#FBBF24" letter-spacing="2">05 / EXPERIENCE, TRAINING &amp; MILESTONES</text>
+
+  <!-- Glowing horizontal track line -->
+  <line x1="72" y1="80" x2="1128" y2="80" stroke="url(#tlLine)" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Node 1: 3D Game Dev Sprint -->
+  <g transform="translate(36, 0)">
+    <circle cx="36" cy="80" r="10" fill="#0B0F1D" stroke="#C084FC" stroke-width="3"/>
+    <circle cx="36" cy="80" r="3.5" fill="#F3E8FF"/>
+    <rect x="0" y="102" width="268" height="118" rx="14" fill="#11162B" stroke="#C084FC" stroke-opacity="0.45"/>
+    <text x="18" y="128" class="mono" font-size="10" fill="#C084FC" font-weight="700">INDEPENDENT • 15-DAY SPRINT</text>
+    <text x="18" y="152" class="sans" font-size="14.5" font-weight="700" fill="#F8FAFC">3D Game Dev &amp; Design</text>
+    <text x="18" y="174" class="sans" font-size="12" fill="#CBD5E1">Low-poly assets, houses, props</text>
+    <text x="18" y="191" class="sans" font-size="12" fill="#CBD5E1">&amp; world-building in Blender/Unity.</text>
+    <text x="18" y="210" class="mono" font-size="9.5" fill="#94A3B8">PIPELINE: BLENDER → UNITY</text>
+  </g>
+
+  <!-- Node 2: Python Internship -->
+  <g transform="translate(322, 0)">
+    <circle cx="36" cy="80" r="10" fill="#0B0F1D" stroke="#22D3EE" stroke-width="3"/>
+    <circle cx="36" cy="80" r="3.5" fill="#CFFAFE"/>
+    <rect x="0" y="102" width="276" height="118" rx="14" fill="#11162B" stroke="#22D3EE" stroke-opacity="0.45"/>
+    <text x="18" y="128" class="mono" font-size="10" fill="#22D3EE" font-weight="700">22 MAY – 22 JUNE 2026</text>
+    <text x="18" y="152" class="sans" font-size="14.5" font-weight="700" fill="#F8FAFC">Python Development Intern</text>
+    <text x="18" y="174" class="sans" font-size="12" fill="#CBD5E1">Sysslan IT Solutions • Remote</text>
+    <text x="18" y="191" class="sans" font-size="12" fill="#CBD5E1">Tasks &amp; GitHub code management.</text>
+    <text x="18" y="210" class="mono" font-size="9.5" fill="#94A3B8">PRACTICAL PYTHON BUILD</text>
+  </g>
+
+  <!-- Node 3: Core Java Training -->
+  <g transform="translate(616, 0)">
+    <circle cx="36" cy="80" r="10" fill="#0B0F1D" stroke="#34D399" stroke-width="3"/>
+    <circle cx="36" cy="80" r="3.5" fill="#D1FAE5"/>
+    <rect x="0" y="102" width="272" height="118" rx="14" fill="#11162B" stroke="#34D399" stroke-opacity="0.45"/>
+    <text x="18" y="128" class="mono" font-size="10" fill="#34D399" font-weight="700">4 JUNE – 6 JULY 2026</text>
+    <text x="18" y="152" class="sans" font-size="14.5" font-weight="700" fill="#F8FAFC">Core Java Programming</text>
+    <text x="18" y="174" class="sans" font-size="12" fill="#CBD5E1">Month-long programming training</text>
+    <text x="18" y="191" class="sans" font-size="12" fill="#CBD5E1">focused on OOP &amp; app skills.</text>
+    <text x="18" y="210" class="mono" font-size="9.5" fill="#94A3B8">OBJECT-ORIENTED DESIGN</text>
+  </g>
+
+  <!-- Node 4: Certifications & NPTEL -->
+  <g transform="translate(906, 0)">
+    <circle cx="36" cy="80" r="10" fill="#0B0F1D" stroke="#FBBF24" stroke-width="3"/>
+    <circle cx="36" cy="80" r="3.5" fill="#FEF3C7"/>
+    <rect x="0" y="102" width="258" height="118" rx="14" fill="#1B1622" stroke="#FBBF24" stroke-opacity="0.55"/>
+    <text x="18" y="128" class="mono" font-size="10" fill="#FBBF24" font-weight="700">ACHIEVEMENTS</text>
+    <text x="18" y="152" class="sans" font-size="14.5" font-weight="700" fill="#FEF3C7">NPTEL Silver Batch</text>
+    <text x="18" y="174" class="sans" font-size="12" fill="#CBD5E1">79% score milestone</text>
+    <text x="18" y="191" class="sans" font-size="12" fill="#CBD5E1">18+ technical certificates earned.</text>
+    <text x="18" y="210" class="mono" font-size="9.5" fill="#FDE68A">CONTINUOUS LEARNING</text>
+  </g>
+</svg>

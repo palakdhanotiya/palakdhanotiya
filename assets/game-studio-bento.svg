@@ -1,0 +1,232 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430" role="img" aria-label="The Lost Magic Village — Low-Poly Fantasy Island Diorama and Game Dev Studio Blueprint">
+  <defs>
+    <linearGradient id="gBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090B1A"/>
+      <stop offset="50%" stop-color="#140C2C"/>
+      <stop offset="100%" stop-color="#071822"/>
+    </linearGradient>
+    <radialGradient id="gHalo" cx="28%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#8A2BE2" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#22D3EE" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#090B1A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="grassTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="rockLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3B2B5C"/>
+      <stop offset="100%" stop-color="#17122B"/>
+    </linearGradient>
+    <linearGradient id="rockRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#0B1628"/>
+    </linearGradient>
+    <linearGradient id="waterFall" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#67E8F9" stop-opacity="0.9"/>
+      <stop offset="65%" stop-color="#06B6D4" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="warmGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="gClip"><rect x="2" y="2" width="1196" height="426" rx="22"/></clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'Fira Code', 'Consolas', monospace; }
+      .islandBob { animation: bob 6.5s ease-in-out infinite; }
+      .firefly1 { animation: ff 3.4s ease-in-out infinite; }
+      .firefly2 { animation: ff 4.2s ease-in-out infinite 1.2s; }
+      .firefly3 { animation: ff 2.9s ease-in-out infinite 0.6s; }
+      .crysBob { animation: cb 3.8s ease-in-out infinite; }
+      .wfFlow { stroke-dasharray: 14 10; animation: wf 2.4s linear infinite; }
+      @keyframes bob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
+      @keyframes cb { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+      @keyframes ff { 0%, 100% { opacity: 0.2; transform: translateY(0px); } 50% { opacity: 1; transform: translateY(-8px); } }
+      @keyframes wf { to { stroke-dashoffset: -48; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#gClip)">
+    <rect width="1200" height="430" fill="url(#gBg)"/>
+    <rect width="1200" height="430" fill="url(#gHalo)"/>
+
+    <!-- LEFT SHOWCASE: Floating Low-Poly Fantasy Island Diorama -->
+    <g transform="translate(292, 232)">
+      <!-- Soft shadow below floating island -->
+      <ellipse cx="0" cy="146" rx="122" ry="18" fill="#03050C" opacity="0.65"/>
+      <ellipse cx="0" cy="146" rx="78" ry="10" fill="#8A2BE2" opacity="0.24"/>
+
+      <g class="islandBob">
+        <!-- Small floating side pebbles -->
+        <polygon points="-172,42 -152,26 -136,42 -154,68" fill="#3B2B5C"/>
+        <polygon points="-152,26 -136,42 -154,68" fill="#1E3A5F"/>
+        <polygon points="-172,42 -152,26 -136,42 -154,48" fill="#10B981"/>
+
+        <polygon points="150,24 168,12 184,26 168,52" fill="#3B2B5C"/>
+        <polygon points="168,12 184,26 168,52" fill="#0E7490"/>
+        <polygon points="150,24 168,12 184,26 168,30" fill="#34D399"/>
+
+        <!-- Main island underside rock facets -->
+        <polygon points="-164,8 -62,62 -28,128 -118,74" fill="#281D45"/>
+        <polygon points="-62,62 34,70 -28,128" fill="url(#rockLeft)"/>
+        <polygon points="34,70 116,52 46,120 -28,128" fill="url(#rockRight)"/>
+        <polygon points="116,52 164,6 108,82 46,120" fill="#0F2640"/>
+
+        <!-- Side dirt bevel rim -->
+        <polygon points="-164,8 -62,62 -62,48 -164,-6" fill="#432861"/>
+        <polygon points="-62,62 34,70 34,56 -62,48" fill="#334155"/>
+        <polygon points="34,70 116,52 116,38 34,56" fill="#1E293B"/>
+        <polygon points="116,52 164,6 164,-8 116,38" fill="#0F172A"/>
+
+        <!-- Lush isometric grass plateau -->
+        <polygon points="-164,-6 -58,-54 62,-44 164,-8 116,38 34,56 -62,48" fill="url(#grassTop)"/>
+        <!-- Slightly lighter inner terrace facet -->
+        <polygon points="-112,-14 -40,-42 42,-36 96,-10 38,24 -48,22" fill="#6EE7B7" fill-opacity="0.28"/>
+
+        <!-- Miniature stream + glowing waterfall over edge -->
+        <path d="M 10 -34 Q 26 -8, 12 22 T 42 54" fill="none" stroke="#22D3EE" stroke-width="11" stroke-linecap="round" opacity="0.82"/>
+        <path d="M 38 54 L 38 148" stroke="url(#waterFall)" stroke-width="14" stroke-linecap="round"/>
+        <path class="wfFlow" d="M 38 56 L 38 136" stroke="#CFFAFE" stroke-width="2.5" stroke-linecap="round"/>
+
+        <!-- Winding village dirt path -->
+        <path d="M -92 10 Q -36 18, -12 -6 T 74 -12" fill="none" stroke="#D6B278" stroke-width="7" stroke-linecap="round" opacity="0.72"/>
+
+        <!-- Low-poly fantasy cottage #1 (Hero house) -->
+        <g transform="translate(-54, -22)">
+          <!-- Walls -->
+          <polygon points="-28,16 -28,-12 0,2 0,30" fill="#DDD6FE"/>
+          <polygon points="0,2 28,-12 28,16 0,30" fill="#A78BFA"/>
+          <!-- Roof -->
+          <polygon points="-34,-10 0,-38 0,4" fill="#7C3AED"/>
+          <polygon points="0,-38 34,-10 0,4" fill="#5B21B6"/>
+          <!-- Warm glowing windows + door -->
+          <rect x="-18" y="-2" width="8" height="9" rx="1" fill="#FDE68A" filter="url(#warmGlow)"/>
+          <polygon points="10,24 10,8 20,3 20,19" fill="#4C1D95"/>
+          <rect x="12" y="-3" width="6" height="6" rx="1" fill="#FDE68A" filter="url(#warmGlow)"/>
+          <!-- Chimney -->
+          <rect x="-18" y="-36" width="8" height="16" fill="#64748B"/>
+        </g>
+
+        <!-- Miniature cottage #2 -->
+        <g transform="translate(-112, -2)">
+          <polygon points="-16,10 -16,-6 0,2 0,18" fill="#E2E8F0"/>
+          <polygon points="0,2 16,-6 16,10 0,18" fill="#94A3B8"/>
+          <polygon points="-20,-5 0,-22 0,2" fill="#0891B2"/>
+          <polygon points="0,-22 20,-5 0,2" fill="#155E75"/>
+          <rect x="-10" y="0" width="5" height="6" fill="#FDE68A" filter="url(#warmGlow)"/>
+        </g>
+
+        <!-- Floating Arcane Restoration Crystal Spire (Right of island) -->
+        <g transform="translate(88, -32)">
+          <!-- Stone shrine ring -->
+          <ellipse cx="0" cy="18" rx="26" ry="9" fill="#1E293B" stroke="#FBBF24" stroke-opacity="0.7" stroke-width="1.2"/>
+          <ellipse cx="0" cy="18" rx="16" ry="5" fill="#FBBF24" opacity="0.35"/>
+          <g class="crysBob" filter="url(#warmGlow)">
+            <polygon points="0,-54 -18,-14 0,-4" fill="#FDE68A"/>
+            <polygon points="0,-54 18,-14 0,-4" fill="#F59E0B"/>
+            <polygon points="-18,-14 0,14 0,-4" fill="#B45309"/>
+            <polygon points="18,-14 0,14 0,-4" fill="#D97706"/>
+          </g>
+        </g>
+
+        <!-- Low-poly Pine Forest Cluster -->
+        <g>
+          <polygon points="12,-46 -6,-18 30,-18" fill="#047857"/>
+          <polygon points="12,-62 -2,-36 26,-36" fill="#10B981"/>
+          <rect x="9" y="-18" width="6" height="10" fill="#78350F"/>
+
+          <polygon points="44,-36 30,-12 58,-12" fill="#065F46"/>
+          <polygon points="44,-49 33,-28 55,-28" fill="#34D399"/>
+
+          <polygon points="-122,-30 -138,-4 -106,-4" fill="#065F46"/>
+          <polygon points="-122,-44 -134,-22 -110,-22" fill="#10B981"/>
+
+          <polygon points="130,-22 118,-2 142,-2" fill="#0F766E"/>
+          <polygon points="130,-34 121,-16 139,-16" fill="#2DD4BF"/>
+
+          <polygon points="-24,20 -36,38 -12,38" fill="#047857"/>
+          <polygon points="-24,8 -33,24 -15,24" fill="#34D399"/>
+        </g>
+
+        <!-- Drifting fireflies / magic motes -->
+        <g filter="url(#warmGlow)">
+          <circle class="firefly1" cx="-82" cy="-78" r="2.8" fill="#FDE68A"/>
+          <circle class="firefly2" cx="46" cy="-94" r="3" fill="#67E8F9"/>
+          <circle class="firefly3" cx="122" cy="-74" r="2.6" fill="#E9D5FF"/>
+          <circle class="firefly1" cx="-146" cy="-42" r="2.2" fill="#67E8F9"/>
+          <circle class="firefly2" cx="8" cy="-112" r="2.4" fill="#FDE68A"/>
+        </g>
+      </g>
+
+      <!-- Viewport label pill -->
+      <rect x="-108" y="-194" width="216" height="28" rx="14" fill="#0F172A" fill-opacity="0.78" stroke="#FFFFFF" stroke-opacity="0.14"/>
+      <text x="0" y="-176" text-anchor="middle" class="mono" font-size="10.2" fill="#E9D5FF" letter-spacing="1.2">CONCEPT DIORAMA • LOW-POLY</text>
+    </g>
+
+    <!-- Subtle vertical divider between diorama & studio info -->
+    <line x1="564" y1="38" x2="564" y2="392" stroke="#FFFFFF" stroke-opacity="0.09"/>
+
+    <!-- RIGHT PANEL: Modern Indie Game Page Card -->
+    <g transform="translate(602, 48)">
+      <text x="0" y="18" class="mono" font-size="11.5" font-weight="600" fill="#FBBF24" letter-spacing="2">01 / FEATURED GAME STUDIO</text>
+      <text x="0" y="64" class="sans" font-size="38" font-weight="800" fill="#F8FAFC" letter-spacing="-0.8">The Lost Magic Village</text>
+      <text x="0" y="96" class="sans" font-size="15.5" fill="#CBD5E1">
+        A low-poly fantasy adventure built around exploration, enemies,
+      </text>
+      <text x="0" y="118" class="sans" font-size="15.5" fill="#CBD5E1">
+        missions, environmental storytelling, and village restoration.
+      </text>
+
+      <!-- Engine & Status pills -->
+      <g transform="translate(0, 140)" class="mono" font-size="10.8" font-weight="600">
+        <rect x="0" y="0" width="90" height="28" rx="8" fill="#1E293B" stroke="#FFFFFF" stroke-opacity="0.16"/>
+        <text x="45" y="18" text-anchor="middle" fill="#F8FAFC">UNITY</text>
+        <rect x="100" y="0" width="108" height="28" rx="8" fill="#7C2D12" fill-opacity="0.45" stroke="#FB923C" stroke-opacity="0.6"/>
+        <text x="154" y="18" text-anchor="middle" fill="#FFEDD5">BLENDER</text>
+        <rect x="218" y="0" width="144" height="28" rx="8" fill="#4C1D95" fill-opacity="0.45" stroke="#C084FC" stroke-opacity="0.6"/>
+        <text x="290" y="18" text-anchor="middle" fill="#F3E8FF">15-DAY SPRINT</text>
+        <rect x="372" y="0" width="154" height="28" rx="8" fill="#78350F" fill-opacity="0.45" stroke="#FBBF24" stroke-opacity="0.6"/>
+        <text x="449" y="18" text-anchor="middle" fill="#FEF3C7">IN DEVELOPMENT</text>
+      </g>
+
+      <!-- 4-Zone Blueprint Mini Cards -->
+      <text x="0" y="204" class="mono" font-size="11" fill="#94A3B8" letter-spacing="1.4">PLANNED FOUR-ZONE BLUEPRINT</text>
+      <g transform="translate(0, 218)">
+        <rect x="0" y="0" width="128" height="72" rx="12" fill="#111827" fill-opacity="0.82" stroke="#C084FC" stroke-opacity="0.45"/>
+        <text x="14" y="24" class="mono" font-size="10" fill="#C084FC" font-weight="700">ZONE 01</text>
+        <text x="14" y="44" class="sans" font-size="12.5" font-weight="700" fill="#F8FAFC">Exploration</text>
+        <text x="14" y="60" class="mono" font-size="9.2" fill="#94A3B8">Planned</text>
+
+        <rect x="138" y="0" width="128" height="72" rx="12" fill="#111827" fill-opacity="0.82" stroke="#22D3EE" stroke-opacity="0.45"/>
+        <text x="152" y="24" class="mono" font-size="10" fill="#22D3EE" font-weight="700">ZONE 02</text>
+        <text x="152" y="44" class="sans" font-size="12.5" font-weight="700" fill="#F8FAFC">Environments</text>
+        <text x="152" y="60" class="mono" font-size="9.2" fill="#94A3B8">Planned</text>
+
+        <rect x="276" y="0" width="128" height="72" rx="12" fill="#111827" fill-opacity="0.82" stroke="#FB7185" stroke-opacity="0.45"/>
+        <text x="290" y="24" class="mono" font-size="10" fill="#FB7185" font-weight="700">ZONE 03</text>
+        <text x="290" y="44" class="sans" font-size="12.5" font-weight="700" fill="#F8FAFC">Enemies</text>
+        <text x="290" y="60" class="mono" font-size="9.2" fill="#94A3B8">Planned</text>
+
+        <rect x="414" y="0" width="128" height="72" rx="12" fill="#111827" fill-opacity="0.82" stroke="#FBBF24" stroke-opacity="0.45"/>
+        <text x="428" y="24" class="mono" font-size="10" fill="#FBBF24" font-weight="700">ZONE 04</text>
+        <text x="428" y="44" class="sans" font-size="12.5" font-weight="700" fill="#F8FAFC">Restoration</text>
+        <text x="428" y="60" class="mono" font-size="9.2" fill="#94A3B8">Planned</text>
+      </g>
+
+      <!-- Bottom pipeline bar -->
+      <rect x="0" y="308" width="542" height="36" rx="10" fill="#0B1120" fill-opacity="0.9" stroke="#FFFFFF" stroke-opacity="0.1"/>
+      <text x="18" y="330" class="mono" font-size="10.8" fill="#CBD5E1">
+        <tspan fill="#FB923C">Blender 3D</tspan>  →  <tspan fill="#94A3B8">Houses, Trees &amp; Props</tspan>  →  <tspan fill="#67E8F9">Export</tspan>  →  <tspan fill="#C084FC">Unity Scene</tspan>
+      </text>
+    </g>
+  </g>
+
+  <rect x="2" y="2" width="1196" height="426" rx="22" fill="none" stroke="url(#gBorder)" stroke-width="1.5"/>
+</svg>

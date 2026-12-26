@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 185" width="1200" height="185" role="img" aria-label="Learning Beyond Limits. Building Beyond Boundaries. — Palak Dhanotiya">
+  <defs>
+    <linearGradient id="fbBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080B18"/>
+      <stop offset="50%" stop-color="#140C2E"/>
+      <stop offset="100%" stop-color="#061420"/>
+    </linearGradient>
+    <radialGradient id="fbGlow" cx="50%" cy="100%" r="58%">
+      <stop offset="0%" stop-color="#8A2BE2" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#06B6D4" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#080B18" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fbText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E9D5FF"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#67E8F9"/>
+    </linearGradient>
+    <linearGradient id="fbBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.5"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', 'Inter', system-ui, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'Fira Code', 'Consolas', monospace; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="181" rx="22" fill="url(#fbBg)"/>
+  <rect x="2" y="2" width="1196" height="181" rx="22" fill="url(#fbGlow)"/>
+
+  <!-- Subtle horizon ridge silhouette -->
+  <polygon points="2,183 2,150 180,126 380,158 600,118 820,156 1020,122 1198,148 1198,183" fill="#0B0E1D" opacity="0.72"/>
+
+  <text x="600" y="76" text-anchor="middle" class="sans" font-size="25" font-weight="800" fill="url(#fbText)" letter-spacing="-0.3">
+    Learning Beyond Limits. Building Beyond Boundaries.
+  </text>
+  <text x="600" y="108" text-anchor="middle" class="mono" font-size="11.5" fill="#CBD5E1" letter-spacing="2.2">
+    PALAK DHANOTIYA  •  DEVELOPER  •  RESEARCHER  •  GAME CREATOR  •  INNOVATOR
+  </text>
+  <text x="600" y="142" text-anchor="middle" class="mono" font-size="10.2" fill="#94A3B8">
+    &#x201C;Ideas are everywhere. What matters is the courage to experiment, the discipline to build, and the curiosity to keep exploring.&#x201D;
+  </text>
+
+  <rect x="2" y="2" width="1196" height="181" rx="22" fill="none" stroke="url(#fbBorder)" stroke-width="1.5"/>
+</svg>
