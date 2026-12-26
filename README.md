@@ -1,265 +1,201 @@
-# 👋 Hi, I'm Palak Dhanotiya
+<a id="top"></a>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=25&duration=3500&pause=1000&color=8A2BE2&center=true&vCenter=true&width=1000&lines=Computer+Science+Engineering+Student;Python+%26+Java+Developer;AI+%26+Cybersecurity+Researcher;Indie+Game+Developer;Turning+Ideas+Into+Technology+%F0%9F%9A%80" alt="Typing SVG" />
+<!-- HEADER (Zero local files required) -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070912,45:8A2BE2,100:06B6D4&height=210&section=header&text=Palak%20Dhanotiya&fontSize=54&fontColor=F8FAFC&fontAlignY=38&desc=Indie%20Game%20Developer%20%E2%80%A2%20AI%20%26%20Security%20Researcher%20%E2%80%A2%20Builder&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Palak Dhanotiya" />
 
-<img src="https://komarev.com/ghpvc/?username=palakdhanotiya&label=Profile%20Views&color=8A2BE2&style=for-the-badge" alt="Profile Views" />
+<br />
 
-**Building • Experimenting • Researching • Creating**
+<!-- TODO: Replace Portfolio URL and Email placeholder below -->
+<p>
+  <a href="https://your-portfolio-link.com">
+    <img src="https://img.shields.io/badge/PORTFOLIO-COMING_SOON-8A2BE2?style=for-the-badge&labelColor=0F172A" alt="Portfolio Placeholder" />
+  </a>
+  <a href="mailto:your.email@example.com">
+    <img src="https://img.shields.io/badge/EMAIL-CONTACT_ME-22D3EE?style=for-the-badge&labelColor=0F172A&color=0891B2" alt="Email Placeholder" />
+  </a>
+  <a href="https://www.linkedin.com/in/palak-dhanotiya">
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0F172A" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/palakdhanotiya">
+    <img src="https://img.shields.io/badge/GITHUB-FOLLOW-C084FC?style=for-the-badge&logo=github&logoColor=white&labelColor=0F172A" alt="GitHub" />
+  </a>
+  <a href="https://codeshield-h4rk.onrender.com/">
+    <img src="https://img.shields.io/badge/CODESHIELD-LIVE-10B981?style=for-the-badge&logo=render&logoColor=white&labelColor=0F172A" alt="CodeShield Live" />
+  </a>
+  <a href="https://github.com/palakdhanotiya">
+    <img src="https://komarev.com/ghpvc/?username=palakdhanotiya&label=VIEWS&color=8A2BE2&style=for-the-badge" alt="Profile Views" />
+  </a>
+</p>
+
+<sub>
+  <a href="#game-studio"><b>Game Studio</b></a> &nbsp;&middot;&nbsp;
+  <a href="#research-lab"><b>Research Lab</b></a> &nbsp;&middot;&nbsp;
+  <a href="#projects"><b>Projects</b></a> &nbsp;&middot;&nbsp;
+  <a href="#stack"><b>Tech Stack</b></a> &nbsp;&middot;&nbsp;
+  <a href="#journey"><b>Journey</b></a> &nbsp;&middot;&nbsp;
+  <a href="#analytics"><b>Stats</b></a> &nbsp;&middot;&nbsp;
+  <a href="#connect"><b>Connect</b></a>
+</sub>
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+> I'm **Palak Dhanotiya**, a third-year **B.Tech Computer Science Engineering** student from India 🇮🇳 designing low-poly fantasy worlds, researching AI-generated code security, and building full-stack digital experiences.
+>
+> Building &bull; Experimenting &bull; Researching &bull; Creating
 
-I'm **Palak Dhanotiya**, a third-year B.Tech Computer Science Engineering student from India 🇮🇳.
-
-I'm interested in building technology that combines software engineering, artificial intelligence, cybersecurity, and creative problem-solving.
-
-Rather than limiting myself to one domain, I enjoy exploring different areas of computer science through practical projects, research experiments, and independent development.
-
-- 💻 Developing software applications using Python and Java.
-- 🔐 Exploring cybersecurity and AI-generated code security.
-- 🎮 Creating 3D environments and indie game prototypes.
-- 🌐 Building full-stack applications and backend systems.
-- 🧪 Experimenting with new technologies and unconventional project ideas.
-- 🚀 Interested in research, entrepreneurship, and innovative technology.
+```yaml
+focus:       ["Indie Game Dev (Unity & Blender)", "AI & Code Security Research", "Full-Stack Web"]
+flagship:    "The Lost Magic Village — 4-zone low-poly fantasy adventure"
+security:    "CodeShield (Python + Flask) • cybersecurity-risks-ai-generated-code"
+archive:     "THE UNKNOWN FILES"
+portfolio:   "https://your-portfolio-link.com"  # TODO: Replace
+email:       "your.email@example.com"           # TODO: Replace
+```
 
 ---
 
-## 🎯 What I'm Currently Working On
+<a id="game-studio"></a>
 
-- 🔐 **AI & Cybersecurity Research:** Investigating security risks associated with AI-generated code.
-- 🎮 **Indie Game Development:** Developing *The Lost Magic Village* using Blender and Unity.
-- 🗂️ **THE UNKNOWN FILES:** Developing an interactive digital mystery and research archive.
-- 🌐 **Backend Development:** Strengthening Flask, Django, JavaScript and database integration.
-- 🤖 **AI Exploration:** Understanding intelligent systems and their applications.
+### `01 /` Featured Game Studio — *The Lost Magic Village*
 
----
+`Unity` &bull; `Blender` &bull; `Low-Poly Fantasy Adventure` &bull; `15-Day Sprint` &bull; `In Development`
 
-## 🛠️ Technical Skills
+| Planned Zone | Focus |
+| :--- | :--- |
+| **Zone 01** | Exploration |
+| **Zone 02** | Environments, Houses, Vegetation &amp; Props |
+| **Zone 03** | Enemies &amp; Missions |
+| **Zone 04** | Village Restoration |
 
-### Programming Languages
+<details>
+<summary><b>Toggle 3D pipeline &amp; design notes</b></summary>
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,html,css,js" />
-</p>
+<br />
 
-### Web & Backend Development
+`Blender 3D` → Houses, Vegetation &amp; Props → Asset Export → `Unity Scene Integration` &amp; Environmental Storytelling
 
-<p>
-<img src="https://skillicons.dev/icons?i=flask,django,html,css,js" />
-</p>
-
-### Databases & Backend Services
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,supabase" />
-</p>
-
-### Game Development & 3D Design
-
-<p>
-<img src="https://skillicons.dev/icons?i=unity,blender" />
-</p>
-
-### Tools & Development Environment
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
-</p>
-
-### Additional Areas
-
-- Cybersecurity Fundamentals
-- AI & Machine Learning Fundamentals
-- Database Management Systems
-- Software Engineering
-- Research & Technical Documentation
-- 3D Environment Design
-- Game Systems Development
+</details>
 
 ---
 
-## 💼 Experience & Training
+<a id="research-lab"></a>
 
-### 🐍 Python Development Intern
-**Sysslan IT Solutions | Remote**
+### `02 /` AI &amp; Cybersecurity Research Lab
 
-*22 May 2026 – 22 June 2026*
-
-- Completed assigned Python development tasks.
-- Applied programming concepts to practical assignments.
-- Maintained project code using GitHub.
-- Developed hands-on programming and problem-solving experience.
-
-### ☕ Core Java Programming
-**Programming Training**
-
-*4 June 2026 – 6 July 2026*
-
-- Completed a month-long Core Java programming learning period.
-- Practiced object-oriented programming concepts.
-- Strengthened Java fundamentals and application development skills.
-
-### 🎮 3D Game Development & Design
-**Independent Development | Blender & Unity**
-
-- Completed an intensive 15-day game development sprint.
-- Created low-poly 3D environments and game assets using Blender.
-- Worked on environmental design, houses, vegetation, props, and world-building.
-- Explored asset export, scene integration, and environment development in Unity.
-- Developed practical understanding of the 3D game development pipeline.
+- **🛡️ CodeShield** (`Python` `Flask` `Cybersecurity`) — Security scanning app with Flask web interface. [Repo](https://github.com/palakdhanotiya/CodeShield) &bull; [Live App](https://codeshield-h4rk.onrender.com/)
+- **🧪 AI-Generated Code Security Research** — Investigating vulnerabilities, security evaluation, and mitigation in AI-assisted software development. [Research Repo](https://github.com/palakdhanotiya/cybersecurity-risks-ai-generated-code)
 
 ---
 
-## 🚀 Featured Projects
+<a id="projects"></a>
 
-### 🔐 CodeShield
-**Python | Flask | Cybersecurity**
+### `03 /` Selected Builds
 
-A Python-based security scanning project with a Flask web interface.
-
-- Developed a security-focused code scanning application.
-- Integrated scanning functionality with a web-based interface.
-- Explored secure coding practices and vulnerability identification.
-
-🔗 [GitHub Repository](https://github.com/palakdhanotiya/CodeShield)  
-🌐 [Live Application](https://codeshield-h4rk.onrender.com/)
-
-### 🗂️ THE UNKNOWN FILES
-**Web Development | Interactive Digital Archive**
-
-An interactive digital mystery and research archive designed around structured case files and user submissions.
-
-- Case-file-based information organization.
-- Interactive submission functionality.
-- Archivist review system.
-- Digital investigation and discovery experience.
-
-### 🍽️ QR-Based Restaurant Ordering System
-**HTML | CSS | JavaScript | Supabase**
-
-A digital restaurant ordering solution that simplifies the customer ordering process through table-specific QR codes.
-
-- QR-based table identification.
-- Digital menu and category browsing.
-- Shopping cart and checkout workflow.
-- Order ID generation.
-- Supabase-connected order management.
-- Order status tracking.
-
-### 🎮 The Lost Magic Village
-**Unity | Blender | 3D Game Development**
-
-A low-poly fantasy adventure game featuring exploration, enemies, missions, and village restoration.
-
-- Designed multiple fantasy environments.
-- Created custom 3D assets using Blender.
-- Planned four explorable zones.
-- Developed environmental storytelling and restoration mechanics.
-- Explored Unity scene building and asset integration.
-
-### 🌐 SkillVerse
-**Web Development Project**
-
-A completed web development project focused on building an interactive digital platform.
-
-### 📧 Java Mail Sender
-**Java | Apache NetBeans**
-
-A Java-based email sending application developed using Apache NetBeans.
-
-### 🔬 AI-Generated Code Security Research
-**Cybersecurity | Research | Software Security**
-
-Research project exploring cybersecurity risks associated with AI-generated code.
-
-- Investigating vulnerabilities in AI-assisted software development.
-- Exploring secure coding approaches.
-- Studying security evaluation and risk mitigation.
-- Building a foundation for deeper research into AI and software security.
-
-🔗 [Research Repository](https://github.com/palakdhanotiya/cybersecurity-risks-ai-generated-code)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🎮 The Lost Magic Village</b><br />
+      <sub><code>Unity</code> &bull; <code>Blender</code> &bull; <code>3D Game Dev</code></sub>
+      <p>Low-poly fantasy adventure featuring exploration, enemies, missions, planned 4 zones, and village restoration.</p>
+    </td>
+    <td width="50%" valign="top">
+      <b>🔐 CodeShield</b><br />
+      <sub><code>Python</code> &bull; <code>Flask</code> &bull; <code>Cybersecurity</code></sub>
+      <p>Security-focused code scanner with web interface. <a href="https://github.com/palakdhanotiya/CodeShield">Repo</a> &bull; <a href="https://codeshield-h4rk.onrender.com/">Live</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🔬 AI-Generated Code Security Research</b><br />
+      <sub><code>Cybersecurity</code> &bull; <code>Research</code></sub>
+      <p>Investigating risks, evaluation &amp; mitigation in AI-generated code. <a href="https://github.com/palakdhanotiya/cybersecurity-risks-ai-generated-code">Research Repo</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <b>🗂️ THE UNKNOWN FILES</b><br />
+      <sub><code>Web Dev</code> &bull; <code>Interactive Archive</code></sub>
+      <p>Digital mystery and research archive with structured case files, user submissions, and archivist review.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🍽️ QR-Based Restaurant Ordering System</b><br />
+      <sub><code>HTML</code> &bull; <code>CSS</code> &bull; <code>JS</code> &bull; <code>Supabase</code></sub>
+      <p>Table-specific QR identification, digital menu, cart &amp; checkout, order IDs, Supabase management &amp; tracking.</p>
+    </td>
+    <td width="50%" valign="top">
+      <b>🌐 SkillVerse &nbsp;&bull;&nbsp; 📧 Java Mail Sender</b><br />
+      <sub><code>Web Dev</code> &bull; <code>Java</code> &bull; <code>Apache NetBeans</code></sub>
+      <p>Interactive web platform project and Java-based email sender built in Apache NetBeans.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 📚 Certifications & Achievements
+<a id="stack"></a>
 
-- NPTEL Certification – Silver Batch (79%).
-- 18+ professional and technical certificates.
-- Python Development Internship – Sysslan IT Solutions.
-- Core Java Programming training.
-- Hands-on experience with independent software and game development projects.
-
----
-
-## 📊 GitHub Analytics
+### `04 /` Tech Stack
 
 <div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=palakdhanotiya&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=palakdhanotiya&layout=compact&theme=tokyonight&hide_border=true"/>
-
+  <img src="https://skillicons.dev/icons?i=unity,blender,python,java,c,cpp,js,html,css&theme=dark" alt="Core Skills" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=flask,django,mysql,supabase,git,github,vscode,linux&theme=dark" alt="Backend, Data and Tools" />
+  <br /><br />
+  <sub><code>Cybersecurity Fundamentals</code> &bull; <code>AI &amp; ML Fundamentals</code> &bull; <code>DBMS</code> &bull; <code>Software Engineering</code> &bull; <code>3D Environment Design</code> &bull; <code>Game Systems Development</code> &bull; <code>Research &amp; Technical Docs</code> &bull; <code>Apache NetBeans</code></sub>
 </div>
 
 ---
 
-## 🔥 Contribution Streak
+<a id="journey"></a>
+
+### `05 /` Experience, Training &amp; Milestones
+
+- **🎮 3D Game Development &amp; Design** — Independent | Blender &amp; Unity *(15-day sprint: low-poly houses, vegetation, props, Unity scene integration)*
+- **🐍 Python Development Intern** — Sysslan IT Solutions | Remote *(22 May 2026 – 22 June 2026)*
+- **☕ Core Java Programming** — Programming Training *(4 June 2026 – 6 July 2026)*
+- **🏆 Achievements** — **NPTEL Silver Batch (79%)** &bull; **18+ professional &amp; technical certificates**
+
+---
+
+<a id="analytics"></a>
+
+### `06 /` GitHub Analytics
 
 <div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=palakdhanotiya&theme=tokyonight&hide_border=true"/>
-
+  <img height="172" src="https://github-readme-stats.vercel.app/api?username=palakdhanotiya&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090D1B&title_color=C084FC&icon_color=22D3EE&text_color=E2E8F0" alt="GitHub Stats" />
+  <img height="172" src="https://github-readme-stats.vercel.app/api/top-langs/?username=palakdhanotiya&layout=compact&theme=tokyonight&hide_border=true&bg_color=090D1B&title_color=C084FC&text_color=E2E8F0" alt="Top Languages" />
+  <br /><br />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=palakdhanotiya&theme=tokyonight&hide_border=true&background=090D1B&ring=A855F7&fire=22D3EE&currStreakLabel=C084FC" alt="Contribution Streak" />
+  <br /><br />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=palakdhanotiya&theme=tokyo-night&hide_border=true&bg_color=090D1B&color=CBD5E1&line=8A2BE2&point=22D3EE&area=true&area_color=8A2BE2" width="100%" alt="Activity Graph" />
 </div>
 
 ---
 
-## 📈 Contribution Activity
+<a id="connect"></a>
+
+### `07 /` Connect &amp; Collaborate
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=palakdhanotiya&theme=tokyo-night&hide_border=true"/>
+<!-- TODO: Replace your.email@example.com and https://your-portfolio-link.com -->
+<table>
+  <tr>
+    <td align="center" width="25%"><b>🌐 Portfolio</b><br /><sub><a href="https://your-portfolio-link.com">your-portfolio-link.com</a></sub></td>
+    <td align="center" width="25%"><b>✉️ Email</b><br /><sub><a href="mailto:your.email@example.com">your.email@example.com</a></sub></td>
+    <td align="center" width="25%"><b>💼 LinkedIn</b><br /><sub><a href="https://www.linkedin.com/in/palak-dhanotiya">palak-dhanotiya</a></sub></td>
+    <td align="center" width="25%"><b>💻 GitHub</b><br /><sub><a href="https://github.com/palakdhanotiya">@palakdhanotiya</a></sub></td>
+  </tr>
+</table>
 
-</div>
+> *"Ideas are everywhere. What matters is the courage to experiment, the discipline to build, and the curiosity to keep exploring."*
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,55:8A2BE2,100:070912&height=130&section=footer&text=Learning%20Beyond%20Limits.%20Building%20Beyond%20Boundaries.&fontSize=21&fontColor=F8FAFC&fontAlignY=68" width="100%" alt="Footer" />
 
-## 🌐 Connect With Me
-
-<div align="left">
-
-<a href="https://www.linkedin.com/in/palak-dhanotiya">
-<img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
-
-<a href="https://github.com/palakdhanotiya">
-<img src="https://skillicons.dev/icons?i=github" />
-</a>
-
-</div>
-
-- 📍 India
-- 💼 [LinkedIn](https://www.linkedin.com/in/palak-dhanotiya)
-- 💻 [GitHub](https://github.com/palakdhanotiya)
-
----
-
-## 🌌 My Philosophy
-
-> Ideas are everywhere. What matters is the courage to experiment, the discipline to build, and the curiosity to keep exploring.
-
-I believe in learning beyond boundaries, combining different fields of technology, and building things that have the potential to make a difference.
-
-<div align="center">
-
-### ⭐ Learning Beyond Limits. Building Beyond Boundaries. ⭐
-
-**Palak Dhanotiya**
-
-*Developer • Researcher • Game Creator • Innovator*
+<sub><b>Palak Dhanotiya</b> &bull; Developer &bull; Researcher &bull; Game Creator &bull; Innovator &bull; India</sub>
 
 </div>
