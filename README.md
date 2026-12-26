@@ -1,9 +1,9 @@
-<a id="top"></a>
+﻿<a id="top"></a>
 
 <div align="center">
 
 <!-- HERO BANNER -->
-<img src="./assets/hero-banner.svg" alt="Palak Dhanotiya — Indie Game Developer, AI &amp; Cybersecurity Researcher, Software Engineer" width="100%" />
+<img src="./assets/hero-banner.svg" alt="Palak Dhanotiya â€” Indie Game Developer, AI &amp; Cybersecurity Researcher, Software Engineer" width="100%" />
 
 <br />
 
@@ -68,28 +68,28 @@
 <br />
 
 <!-- ABOUT (CLEAN EDITORIAL + INTERACTIVE ACCORDION) -->
-> I'm **Palak Dhanotiya**, a third-year **B.Tech Computer Science Engineering** student from India 🇮🇳 building at the intersection of **indie game development**, **AI &amp; cybersecurity research**, and **full-stack software engineering**.
+> I'm **Palak Dhanotiya**, a third-year **B.Tech Computer Science Engineering** student from India ðŸ‡®ðŸ‡³ building at the intersection of **indie game development**, **AI &amp; cybersecurity research**, and **full-stack software engineering**.
 >
 > Building &bull; Experimenting &bull; Researching &bull; Creating
 
 <details>
-<summary><b>⚡ Open full bio &amp; what I'm currently building</b></summary>
+<summary><b>âš¡ Open full bio &amp; what I'm currently building</b></summary>
 
 <br />
 
-- 💻 Developing software applications using **Python** and **Java**.
-- 🔐 Exploring **cybersecurity** and **AI-generated code security**.
-- 🎮 Creating **3D environments** and **indie game prototypes**.
-- 🌐 Building **full-stack applications** and **backend systems**.
-- 🧪 Experimenting with new technologies and unconventional project ideas.
-- 🚀 Interested in **research, entrepreneurship, and innovative technology**.
+- ðŸ’» Developing software applications using **Python** and **Java**.
+- ðŸ” Exploring **cybersecurity** and **AI-generated code security**.
+- ðŸŽ® Creating **3D environments** and **indie game prototypes**.
+- ðŸŒ Building **full-stack applications** and **backend systems**.
+- ðŸ§ª Experimenting with new technologies and unconventional project ideas.
+- ðŸš€ Interested in **research, entrepreneurship, and innovative technology**.
 
 **Currently Working On:**
-- 🎮 **Indie Game Development:** Developing *The Lost Magic Village* using Blender and Unity.
-- 🔐 **AI &amp; Cybersecurity Research:** Investigating security risks associated with AI-generated code.
-- 🗂️ **THE UNKNOWN FILES:** Building an interactive digital mystery and research archive.
-- 🌐 **Backend Development:** Strengthening Flask, Django, JavaScript, and database integration.
-- 🤖 **AI Exploration:** Understanding intelligent systems and their applications.
+- ðŸŽ® **Indie Game Development:** Developing *The Lost Magic Village* using Blender and Unity.
+- ðŸ” **AI &amp; Cybersecurity Research:** Investigating security risks associated with AI-generated code.
+- ðŸ—‚ï¸ **THE UNKNOWN FILES:** Building an interactive digital mystery and research archive.
+- ðŸŒ **Backend Development:** Strengthening Flask, Django, JavaScript, and database integration.
+- ðŸ¤– **AI Exploration:** Understanding intelligent systems and their applications.
 
 </details>
 
@@ -99,11 +99,11 @@
 
 <!-- 01 / FEATURED GAME STUDIO (ISOMETRIC LOW-POLY ISLAND DIORAMA) -->
 <div align="center">
-  <img src="./assets/game-studio-bento.svg" alt="The Lost Magic Village — Low-Poly Fantasy Island Diorama and 4-Zone Blueprint" width="100%" />
+  <img src="./assets/game-studio-bento.svg" alt="The Lost Magic Village â€” Low-Poly Fantasy Island Diorama and 4-Zone Blueprint" width="100%" />
 </div>
 
 <details>
-<summary><b>🗺️ Toggle interactive game design notes — <i>The Lost Magic Village</i></b></summary>
+<summary><b>ðŸ—ºï¸ Toggle interactive game design notes â€” <i>The Lost Magic Village</i></b></summary>
 
 <br />
 
@@ -120,7 +120,7 @@
 
 <!-- 02 / AI & CYBERSECURITY RESEARCH LAB -->
 <div align="center">
-  <img src="./assets/lab-bento.svg" alt="AI and Cybersecurity Research Lab — CodeShield and AI-Generated Code Security" width="100%" />
+  <img src="./assets/lab-bento.svg" alt="AI and Cybersecurity Research Lab â€” CodeShield and AI-Generated Code Security" width="100%" />
 </div>
 
 <p align="center">
@@ -143,7 +143,7 @@
 
 <a id="projects"></a>
 
-### `03 /` Selected Builds — Click any card to explore
+### `03 /` Selected Builds â€” Click any card to explore
 
 <div align="center">
   <a href="#game-studio"><img src="./assets/card-game.svg" width="49%" alt="The Lost Magic Village" /></a>
@@ -160,16 +160,16 @@
 
 <a id="archive-dossier"></a>
 <details>
-<summary><b>📂 Inspect project specs — <i>THE UNKNOWN FILES</i>, QR Restaurant System, SkillVerse &amp; Java Mail Sender</b></summary>
+<summary><b>ðŸ“‚ Inspect project specs â€” <i>THE UNKNOWN FILES</i>, QR Restaurant System, SkillVerse &amp; Java Mail Sender</b></summary>
 
 <br />
 
-- **🗂️ THE UNKNOWN FILES:** Interactive digital mystery &amp; research archive with case-file-based organization, interactive submission functionality, archivist review system, and digital investigation experience.
+- **ðŸ—‚ï¸ THE UNKNOWN FILES:** Interactive digital mystery &amp; research archive with case-file-based organization, interactive submission functionality, archivist review system, and digital investigation experience.
 <a id="qr-specs"></a>
-- **🍽️ QR-Based Restaurant Ordering System** (`HTML`, `CSS`, `JavaScript`, `Supabase`): Table-specific QR identification, digital menu &amp; category browsing, cart &amp; checkout workflow, order ID generation, Supabase-connected order management, and order status tracking.
+- **ðŸ½ï¸ QR-Based Restaurant Ordering System** (`HTML`, `CSS`, `JavaScript`, `Supabase`): Table-specific QR identification, digital menu &amp; category browsing, cart &amp; checkout workflow, order ID generation, Supabase-connected order management, and order status tracking.
 <a id="more-builds"></a>
-- **🌐 SkillVerse:** Completed web development project focused on building an interactive digital platform.
-- **📧 Java Mail Sender** (`Java`, `Apache NetBeans`): Java-based email sending application developed using Apache NetBeans.
+- **ðŸŒ SkillVerse:** Completed web development project focused on building an interactive digital platform.
+- **ðŸ“§ Java Mail Sender** (`Java`, `Apache NetBeans`): Java-based email sending application developed using Apache NetBeans.
 
 </details>
 
@@ -192,14 +192,14 @@
 </div>
 
 <details>
-<summary><b>📋 Open detailed experience &amp; training notes</b></summary>
+<summary><b>ðŸ“‹ Open detailed experience &amp; training notes</b></summary>
 
 <br />
 
-- **🎮 3D Game Development &amp; Design (Independent | Blender &amp; Unity):** 15-day intensive sprint creating low-poly 3D environments, houses, vegetation, props, asset export, and Unity scene integration.
-- **🐍 Python Development Intern (Sysslan IT Solutions | Remote | 22 May 2026 – 22 June 2026):** Completed assigned Python tasks, applied programming concepts to practical assignments, and maintained code using GitHub.
-- **☕ Core Java Programming (Training | 4 June 2026 – 6 July 2026):** Month-long Core Java learning period practicing OOP concepts and application development skills.
-- **🏆 Certifications &amp; Achievements:** NPTEL Certification – Silver Batch (79%), 18+ professional and technical certificates.
+- **ðŸŽ® 3D Game Development &amp; Design (Independent | Blender &amp; Unity):** 15-day intensive sprint creating low-poly 3D environments, houses, vegetation, props, asset export, and Unity scene integration.
+- **ðŸ Python Development Intern (Sysslan IT Solutions | Remote | 22 May 2026 â€“ 22 June 2026):** Completed assigned Python tasks, applied programming concepts to practical assignments, and maintained code using GitHub.
+- **â˜• Core Java Programming (Training | 4 June 2026 â€“ 6 July 2026):** Month-long Core Java learning period practicing OOP concepts and application development skills.
+- **ðŸ† Certifications &amp; Achievements:** NPTEL Certification â€“ Silver Batch (79%), 18+ professional and technical certificates.
 
 </details>
 
@@ -209,7 +209,7 @@
 
 <a id="arcade"></a>
 
-### `06 /` Arcade — Contribution Snake &amp; GitHub Telemetry
+### `06 /` Arcade â€” Contribution Snake &amp; GitHub Telemetry
 
 <div align="center">
 
@@ -222,8 +222,8 @@
 
 <br /><br />
 
-<img height="172" src="https://github-readme-stats.vercel.app/api?username=palakdhanotiya&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090D1B&title_color=C084FC&icon_color=22D3EE&text_color=E2E8F0" alt="GitHub Stats" />
-<img height="172" src="https://github-readme-stats.vercel.app/api/top-langs/?username=palakdhanotiya&layout=compact&theme=tokyonight&hide_border=true&bg_color=090D1B&title_color=C084FC&text_color=E2E8F0" alt="Top Languages" />
+<img height="172" src="https://github-stats-extended.vercel.app/api?username=palakdhanotiya&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090D1B&title_color=C084FC&icon_color=22D3EE&text_color=E2E8F0" alt="GitHub Stats" />
+<img height="172" src="https://github-stats-extended.vercel.app/api/top-langs/?username=palakdhanotiya&layout=compact&theme=tokyonight&hide_border=true&bg_color=090D1B&title_color=C084FC&text_color=E2E8F0" alt="Top Languages" />
 
 <br /><br />
 
@@ -231,7 +231,7 @@
 
 <br /><br />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=palakdhanotiya&theme=tokyo-night&hide_border=true&bg_color=090D1B&color=CBD5E1&line=8A2BE2&point=22D3EE&area=true&area_color=8A2BE2" alt="Contribution Activity Graph" width="100%" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=palakdhanotiya&theme=tokyo-night&hide_border=true&bg_color=090D1B&color=CBD5E1&line=8A2BE2&point=22D3EE&area=true&area_color=8A2BE2" alt="Contribution Activity Graph" width="100%" />
 
 </div>
 
@@ -249,28 +249,29 @@
 <table>
   <tr>
     <td align="center" width="25%">
-      <b>🌐 Portfolio</b><br />
+      <b>ðŸŒ Portfolio</b><br />
       <sub><a href="https://your-portfolio-link.com">your-portfolio-link.com</a></sub>
     </td>
     <td align="center" width="25%">
-      <b>✉️ Email</b><br />
+      <b>âœ‰ï¸ Email</b><br />
       <sub><a href="mailto:palakdhanotiya04@example.com">palakdhanotiya04@example.com</a></sub>
     </td>
     <td align="center" width="25%">
-      <b>💼 LinkedIn</b><br />
+      <b>ðŸ’¼ LinkedIn</b><br />
       <sub><a href="https://www.linkedin.com/in/palak-dhanotiya">palak-dhanotiya</a></sub>
     </td>
     <td align="center" width="25%">
-      <b>💻 GitHub</b><br />
+      <b>ðŸ’» GitHub</b><br />
       <sub><a href="https://github.com/palakdhanotiya">@palakdhanotiya</a></sub>
     </td>
   </tr>
 </table>
 
-<sub>📍 India &nbsp;&bull;&nbsp; <a href="#top">Back to top ↑</a></sub>
+<sub>ðŸ“ India &nbsp;&bull;&nbsp; <a href="#top">Back to top â†‘</a></sub>
 
 <br /><br />
 
-<img src="./assets/footer-banner.svg" alt="Learning Beyond Limits. Building Beyond Boundaries. — Palak Dhanotiya" width="100%" />
+<img src="./assets/footer-banner.svg" alt="Learning Beyond Limits. Building Beyond Boundaries. â€” Palak Dhanotiya" width="100%" />
 
 </div>
+
